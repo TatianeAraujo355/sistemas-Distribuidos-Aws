@@ -1,0 +1,23 @@
+[
+  {
+    "Type": "CUSTOM_JAR",
+    "Name": "RevenueByCountry-W2",
+    "ActionOnFailure": "TERMINATE_CLUSTER",
+    "Jar": "command-runner.jar",
+    "Args": [
+      "hadoop-streaming",
+      "-D",
+      "mapreduce.job.reduces=2",
+      "-files",
+      "s3://projeto-sd-emr-online-retail-2026/scripts/mapper.py,s3://projeto-sd-emr-online-retail-2026/scripts/reducer.py",
+      "-mapper",
+      "python3 mapper.py",
+      "-reducer",
+      "python3 reducer.py",
+      "-input",
+      "s3://projeto-sd-emr-online-retail-2026/input/online_retail_sf100.csv",
+      "-output",
+      "s3://projeto-sd-emr-online-retail-2026/output/revenue-w2/"
+    ]
+  }
+]

@@ -24,27 +24,14 @@ O trabalho é fundamentado no artigo científico:
 - Implementar um experimento prático de processamento distribuído em nuvem;
 - Comparar os resultados com um experimento equivalente em ambiente local (ver link do Colab acima).
 
-## Estrutura do Repositório
-
-```
-├── mapper.py               # Script de mapeamento (Hadoop Streaming)
-├── reducer.py              # Script de redução (Hadoop Streaming)
-├── scripts/                # Scripts auxiliares de execução no cluster EMR
-├── docs/                   # Documentação e relatório do projeto
-│   └── relatorio.pdf
-├── apresentacao/           # Slides da apresentação
-│   └── apresentacao.pptx
-└── README.md
-```
-
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Apache Hadoop (Hadoop Streaming)** — processamento MapReduce na nuvem
 - **AWS Elastic MapReduce (EMR)** — cluster gerenciado na AWS
 - **Amazon S3** — armazenamento de dados de entrada e saída
 - **Python 3**
 
-## 👩‍💻 Autoras
+## Autoras
 
 Projeto desenvolvido por estudantes do curso de Ciência da Computação — Instituto de Computação, UFAL:
 
